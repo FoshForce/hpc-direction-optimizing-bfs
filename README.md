@@ -14,9 +14,9 @@ Course project for **High Performance Computing**, King Mongkut's Institute of T
 
 | Member | Role |
 |---|---|
-| [Your name] | Algorithm analysis: top-down / bottom-up BFS, α–β switching heuristic, OpenMP usage in `src/bfs.cc` |
-| [Member 2] | [Role] |
-| [Member 3] | [Role] |
+| [Mr.Yokphon Ninbarun] | Algorithm analysis: top-down / bottom-up BFS, α–β switching heuristic, OpenMP usage in `src/bfs.cc` |
+| [Mr.Siraphop Limkraisarn] | [Role] |
+| [Mr. Sivakorn Sukchomthong] | [Role] |
 
 ## Algorithm
 
@@ -109,8 +109,7 @@ python3 experiments/scripts/plot_results.py
 
 ## Videos
 
-- [Algorithm walkthrough](YOUTUBE_LINK)
-- [Experiments 1–3](YOUTUBE_LINK)
+- [Algorithm walkthrough](ttps://www.youtube.com/watch?v=ZIx42Oknlgs)
 
 ## Credits
 
