@@ -109,7 +109,7 @@ python3 experiments/scripts/plot_results.py
 
 ## Videos
 
-- [Algorithm walkthrough](ttps://www.youtube.com/watch?v=ZIx42Oknlgs)
+- [Algorithm walkthrough](https://www.youtube.com/watch?v=ZIx42Oknlgs)
 
 ## Credits
 
