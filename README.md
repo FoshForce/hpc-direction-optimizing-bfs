@@ -14,9 +14,9 @@ Course project for **High Performance Computing**, King Mongkut's Institute of T
 
 | Member | Role |
 |---|---|
-| [Mr.Yokphon Ninbarun] | Algorithm analysis: top-down / bottom-up BFS, α–β switching heuristic, OpenMP usage in `src/bfs.cc` |
-| [Mr.Siraphop Limkraisarn] | [Experiment execution: server setup, workload calibration (n = 440 ≈ 20 s), 120 benchmark runs] |
-| [Mr. Sivakorn Sukchomthong] | [Data analysis: timing collection, speedup / efficiency / CV computation, result interpretation] |
+| Mr.Yokphon Ninbarun | Algorithm analysis: top-down / bottom-up BFS, α–β switching heuristic, OpenMP usage in `src/bfs.cc` |
+| Mr.Siraphop Limkraisarn | Experiment execution: server setup, workload calibration (n = 440 ≈ 20 s), 120 benchmark runs |
+| Mr. Sivakorn Sukchomthong | Data analysis: timing collection, speedup / efficiency / CV computation, result interpretation |
 
 ## Algorithm
 
